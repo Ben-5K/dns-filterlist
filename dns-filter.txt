@@ -1,1 +1,9 @@
-
+#======================================================
+# eigene DNS Filterliste für Fritzbox
+#======================================================
+mybluehost.me
+ylksz.com
+silverfallspawn.com
+allinall.shop
+aapnastore.shop
+nachrichtenerlebnis.de
