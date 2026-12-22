@@ -8,4 +8,4 @@ allinall.shop
 aapnastore.shop
 nachrichtenerlebnis.de
 yandex.com
-test.de
+test.com
